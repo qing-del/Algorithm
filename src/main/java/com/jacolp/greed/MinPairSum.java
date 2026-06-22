@@ -3,7 +3,7 @@ package com.jacolp.greed;
 import java.util.Arrays;
 
 /**
- * <a href="https://leetcode.cn/problems/minimize-maximum-pair-sum-in-array">数组中最大数对的最小值</a>
+ * <a href="https://leetcode.cn/problems/minimize-maximum-pair-sum-in-array">力扣-P1189 数组中最大数对的最小值</a>
  * <ol>
  *     <li>这题用的是数学贪心</li>
  *     <li>证明：在n个数中，最小值+最大值即为最小的数对和</li>
